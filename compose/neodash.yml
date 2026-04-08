@@ -1,0 +1,7 @@
+services:
+  neodash:
+    image: neo4jlabs/neodash:latest
+    container_name: neodash
+    restart: unless-stopped
+    ports:
+      - "5005:5005"
